@@ -8,3 +8,7 @@ Si se quiere probar el analizador para un archivo de texto esepcifico que repres
 <img width="763" height="736" alt="json" src="https://github.com/user-attachments/assets/b9a96cf6-c9c0-49c2-bcdf-7cf1c02aa076" />
 
 No olvide guardar los cambios. 
+
+Luego debe abrir una terminal y e ingresar el comando "node index.js"
+
+Si desea ver el arbol sintáctico, debe abrir el archivo PSeInt.g4 y apretar la tecla F5.
