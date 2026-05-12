@@ -1,0 +1,6 @@
+pedido compra { 
+    manzanas:2:150; 
+    peras:9:100;
+    lechuga:5:100;
+    fideos:1:3000;
+}

@@ -1,0 +1,4 @@
+pedido compra = {
+    manzanas[2:50; 
+    peras:9:100=
+}
